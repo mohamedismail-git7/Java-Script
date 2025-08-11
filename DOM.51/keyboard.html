@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEODAS</title>
+</head>
+<body>
+    <button id="sj">1</button>
+</body>
+<script>
+
+    //Key Board listener  
+    // main thing of the keyboard listener we need to call the whole document.
+    
+    let btn = document.getElementById("sj");
+    // its use to find which btn user is clicked
+    document.addEventListener("keydown", (event) =>{            // we Dec as a whole doc.
+
+        console.log(event.key)              // it going to print the btn
+
+        // it use to inc / dec the number by clicking the up and down arrow
+        switch(event.key){
+            case'ArrowUp' :
+                btn.textContent = Number(btn.textContent) +1;
+                break;
+            case 'ArrowDown' :
+                btn.textContent = Number(btn.textContent) -1;
+                break;       
+        }
+    })
+
+    
+
+</script>
+</html>

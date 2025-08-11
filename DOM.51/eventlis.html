@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEODAS</title>
+</head>
+<body>
+    <button id="sj">irukku</button>
+    <button id="change">change</button>
+</body>
+<script>
+    // Listener
+    let btn = document.getElementById("sj");
+
+    btn.addEventListener("click", (event) =>{
+        btn.textContent ="ana illa";
+        console.log("clicked")                      // it used to if the person clicked the button it executed that output
+    })
+
+    btn.addEventListener("mouseover", (event) =>{
+        btn.textContent ="oru vela irukkumo";
+        console.log("hover")                            // same thing works for hover
+    })
+
+    btn.addEventListener("mouseout", (event) =>{
+        btn.textContent ="irukku";
+        console.log("hover out")                        // for hover out
+    })
+
+    let btn2 = document.getElementById("change");
+         btn.addEventListener("click", () => {
+            btn.style.backgroundColor = "green";                   // it used to if the person clicked the button it executed that output
+    })
+
+</script>
+</html>

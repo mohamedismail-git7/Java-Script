@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+</head>
+<body>
+    <h2>TO DO LIST</h2>
+    <ul id="todolist">
+
+    </ul>
+    <div>
+    <input id="addtask" type="text" placeholder="Enter Your Task">
+    <button id="submit">Add task</button>
+    </div>
+    <h3>Completed</h3>
+    <ul id="donelist"></ul>
+</body>
+<script>
+    let submit = document.getElementById("submit")
+    let addTask = document.getElementById("addtask");
+    let todolist = document.getElementById("todolist");
+    let doneList = document.getElementById("donelist");
+
+    let list = new Array();
+    submit.addEventListener('click' ,(event) => {
+        if(addTask.value !='')                          // its doesn't add the null string                
+        {
+        list.push(addTask.value);                       // add the task to that array
+        //this line is used to add the element as a button with the proper index value
+        todolist.innerHTML += '<li id="' + (list.length - 1) + '"><button onclick="complete('+(list.length - 1)+')">' + addTask.value + '</button></li>';
+        addTask.value='';               // its used to null that input
+       
+        } 
+    });
+
+    function complete(id){
+        doneList.innerHTML += '<li>'+list[id]+'</li>';              // this function is used to hide that completed task
+        document.getElementById(id).style.display= "none";
+    }
+</script>
+</html>

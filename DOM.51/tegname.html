@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEODAS</title>
+</head>
+<body>
+    <h1 id="head">nanthanda leo</h1>
+    <div id="box"></div>
+</body>
+<script>
+   let a = document.getElementsByTagName("h1");  // its used to get the whole collection of the <TAG>
+    // we also get classname also
+   //console.log(a);
+
+   let b = document.querySelector("h1");   // its used to get the first element of the tag
+   console.log(b);
+
+   let para = document.createElement('p');   // itss used to create a new element in the console
+   para . textContent = 'ismail';
+   para. id ="head2";                       // it used to add the id
+ //  b.append (para);                            // its used to add the element after the text
+   b.prepend(para);                 // its used to add the element before the text
+   console.log(para);
+</script>
+</html>
